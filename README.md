@@ -239,10 +239,10 @@ I believe strong software engineering starts with strong problem-solving fundame
 <a href="https://leetcode.com/u/Harsh_kr-123">
   <img src="https://img.shields.io/badge/LeetCode-View%20Profile-263449?style=for-the-badge&logo=leetcode&logoColor=F4B860" alt="Harsh Kumar on LeetCode" />
 </a>
-&nbsp;
+<!-- &nbsp;
 <a href="https://codeforces.com/profile/harshkr.221104">
   <img src="https://img.shields.io/badge/Codeforces-View%20Profile-263449?style=for-the-badge&logo=codeforces&logoColor=8DBBFF" alt="Harsh Kumar on Codeforces" />
-</a>
+</a> -->
 <br/><br/>
 <a href="https://www.codechef.com/users/harshkumar12">
   <img src="https://img.shields.io/badge/CodeChef-View%20Profile-263449?style=for-the-badge&logo=codechef&logoColor=D8B99C" alt="Harsh Kumar on CodeChef" />
